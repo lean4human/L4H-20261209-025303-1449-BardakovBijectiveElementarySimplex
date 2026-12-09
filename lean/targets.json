@@ -9,5 +9,38 @@
   "harness_revision": "3c7feca4c5b3db77c2eb837228d8c3240ce17095",
   "repository": "lean4human/L4H-20261209-025303-1449-BardakovBijectiveElementarySimplex",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "Given a group $G$ and an integer $n>2$, does there exist a bijective elementary solution $R\\colon G^n\\to G^n$ to the set-theoretical $n$-simplex equation that is non-trivial in the sense of Question 10.1?\n\nThe Lean statement asks for the exact existence criterion, namely that such an $R$ exists if and only if $G$ has an element other than its identity.",
+          "title": "Bardakov et al. Question 10.1 on bijective elementary simplex solutions on groups",
+          "value": "The criterion determines existence uniformly in the group and in every dimension above two."
+        },
+        "zh": {
+          "statement": "给定群 $G$ 和整数 $n>2$，是否存在满足集合论 $n$-单纯形方程的双射初等解 $R\\colon G^n\\to G^n$，并且按问题 10.1 的定义是非平凡的？\n\nLean 题面刻画存在性，要求证明这种 $R$ 存在当且仅当 $G$ 含有异于单位元的元素。",
+          "title": "Bardakov 等问题 10.1 的群上双射初等单纯形解",
+          "value": "该判据确定了每个群在每个大于二的维数中是否存在这种解。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Valeriy Bardakov",
+          "Bogdan Chuzinov",
+          "Ivan Emel’yanenkov",
+          "Maxim Ivanov",
+          "Tatyana Kozlovskaya",
+          "Vadim Leshkov"
+        ],
+        "locator": "arXiv:2206.08906v1, §10.1, p. 42, Question 10.1, its parenthesized elementary case, and the definition of trivial immediately below. Proposition 4.1(2), p. 13, yields the existence criterion.",
+        "path": "README.md",
+        "prior_credit": "Bardakov et al., Proposition 4.1(2), prove that pairwise commuting coordinate maps give a simplex solution. On a group with a nonidentity element a, put left multiplication by a in one coordinate and identity maps in the others. Its inverse uses left multiplication by the inverse of a. The all-identity tuple is moved, whereas every coordinate permutation fixes it. On a one-element group every map is the identity. Theorems 10.5 and 10.7 study universal verbal tetrahedron solutions. Korepanov's Example 10.8 is a non-elementary 4-simplex solution on nontrivial groups.",
+        "revision": "7bcd056755f514422c8d19643fd6c85826c7e267",
+        "sha256": "81d88e6532dd346a831b1a033c5affa87a911eae93dd9939051c641983e25640"
+      },
+      "state": "preparing",
+      "target_digest": "d74744fb2936b5b72d925eb15537191396b0eb7d8713c5dce03934dd4b668671"
+    }
+  }
 }
