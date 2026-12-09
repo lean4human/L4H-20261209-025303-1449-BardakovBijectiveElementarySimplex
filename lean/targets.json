@@ -24,6 +24,30 @@
           "value": "该判据确定了每个群在每个大于二的维数中是否存在这种解。"
         }
       },
+      "review": {
+        "boundary_cases": "The first permitted dimension is n = 3. The trivial group has only one tuple and thus only the identity map. In every other group the translation witness moves the all-identity tuple.",
+        "correspondence": {
+          "conclusion": "Such a bijective elementary non-coordinate-permutation solution exists precisely when G has a nonidentity element.",
+          "correspondence": "Incident edges reproduce MI_n. For v=a and an edge (a,b), the slot b−1 selects its output; for v=b, slot a selects its output. The remaining edges are left unchanged. Function.Bijective, IsElementary and the negated IsCoordinatePermutation express the three conditions. The equivalence gives the answer separately for all permitted groups and dimensions.",
+          "definitions": "Fin n encodes the slots of a tuple. Edge n is the unordered edge set represented by pairs of distinct ordered endpoints. IsElementary fixes all slots outside a single fixed slot. IsCoordinatePermutation uses a single bijection of slots.",
+          "hypotheses": "Every group G in an arbitrary universe and each natural dimension n > 2, including one-element groups. The published scope is the set-theoretic elementary case, permitting group parameters.",
+          "reviewer": "site-review-BSqaVb2qe9RI53L2jv1QuRQhJZiHRmavSuaOlmB9iPI",
+          "scope": "The literal set-theoretic reading of the parenthesized elementary case in Question 10.1. Section 10 also considers verbal solutions obtained from reduced words. Theorems 10.5 and 10.7 treat universal verbal tetrahedron solutions, while Example 10.8 gives a 4-simplex solution. The narrower verbal interpretation would impose additional restrictions on the witness. The frozen manuscript expressly selects the set-theoretic case. The journal counterpart of this question remains unverified.",
+          "source_statement": "V. Bardakov, B. Chuzinov, I. Emel’yanenkov, M. Ivanov, T. Kozlovskaya and V. Leshkov, arXiv:2206.08906v1 (17 June 2022), Question 10.1 and Proposition 4.1(2). Page 42 asks whether a map R:G^n→G^n, n>2, gives a bijective non-trivial (elementary) solution. The following line defines triviality. Section 3.1 pp. 11–12 defines the set-theoretic simplex equation."
+        },
+        "dependencies": "The Lean target imports Mathlib.Algebra.Group.Basic and Mathlib.Data.Fin.Basic. Section 3.1 gives the equation and Proposition 4.1(2) gives the commuting coordinate maps. The independently compiled solution uses only Target and its Mathlib imports.",
+        "domains": "Every group G in an arbitrary universe and each natural dimension n > 2, including one-element groups.",
+        "evidence": {
+          "audit_sha256": "c59079ef5e84a9e291bae877d779ffe4a11bb1f9e6791b291bd43d215fb35e29",
+          "owner_pull_request": 1,
+          "proposal_sha256": "25e17033036048b7dff95573d5adc30d6f8dbdfb985071ea2797875e74467167"
+        },
+        "nonvacuity": "For a ≠ 1, R(x₁,…,xₙ) = (a x₁,x₂,…,xₙ) is a solution, with inverse obtained by left multiplication by a⁻¹.",
+        "preparer": "site-publication-7bcd056755f514422c8d19643fd6c85826c7e267",
+        "reviewer": "site-review-BSqaVb2qe9RI53L2jv1QuRQhJZiHRmavSuaOlmB9iPI",
+        "source_sha256": "81d88e6532dd346a831b1a033c5affa87a911eae93dd9939051c641983e25640",
+        "target_digest": "d74744fb2936b5b72d925eb15537191396b0eb7d8713c5dce03934dd4b668671"
+      },
       "source": {
         "authors": [
           "Valeriy Bardakov",
@@ -39,7 +63,7 @@
         "revision": "7bcd056755f514422c8d19643fd6c85826c7e267",
         "sha256": "81d88e6532dd346a831b1a033c5affa87a911eae93dd9939051c641983e25640"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "d74744fb2936b5b72d925eb15537191396b0eb7d8713c5dce03934dd4b668671"
     }
   }
