@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The first permitted dimension is n = 3. The trivial group has only one tuple and thus only the identity map. In every other group the translation witness moves the all-identity tuple.",
+      "clause": "domain-and-bijection",
+      "conclusion": "For each permitted pair (G,n), R is a total map of the Cartesian power onto itself and is injective.",
+      "definitions": "The map R has domain and codomain Fin n → G and Function.Bijective is required.",
+      "dependencies": "The Lean target imports Mathlib.Algebra.Group.Basic and Mathlib.Data.Fin.Basic. Section 3.1 gives the equation and Proposition 4.1(2) gives the commuting coordinate maps. The independently compiled solution uses only Target and its Mathlib imports.",
+      "hypotheses": "Every group G in an arbitrary universe and each natural dimension n > 2, including one-element groups.",
+      "nonvacuity": "For a ≠ 1, R(x₁,…,xₙ) = (a x₁,x₂,…,xₙ) is a solution, with inverse obtained by left multiplication by a⁻¹.",
+      "quantifiers": "Every group G in an arbitrary universe and each natural dimension n > 2, including one-element groups.",
+      "scope_and_credit": "V. Bardakov, B. Chuzinov, I. Emel’yanenkov, M. Ivanov, T. Kozlovskaya and V. Leshkov, arXiv:2206.08906v1 (17 June 2022), Question 10.1 and Proposition 4.1(2).",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The first permitted dimension is n = 3. The trivial group has only one tuple and thus only the identity map. In every other group the translation witness moves the all-identity tuple.",
+      "clause": "elementary",
+      "conclusion": "The other coordinates stay fixed.",
+      "definitions": "Corollaries 9.2–9.4 in §9.1 give the coordinate forms at n = 3. The start of §10 specifies the analogous elementary verbal coordinate form.",
+      "dependencies": "The Lean target imports Mathlib.Algebra.Group.Basic and Mathlib.Data.Fin.Basic. Section 3.1 gives the equation and Proposition 4.1(2) gives the commuting coordinate maps. The independently compiled solution uses only Target and its Mathlib imports.",
+      "hypotheses": "Every group G in an arbitrary universe and each natural dimension n > 2, including one-element groups.",
+      "nonvacuity": "For a ≠ 1, R(x₁,…,xₙ) = (a x₁,x₂,…,xₙ) is a solution, with inverse obtained by left multiplication by a⁻¹.",
+      "quantifiers": "One k works for all tuples and all indices outside k.",
+      "scope_and_credit": "V. Bardakov, B. Chuzinov, I. Emel’yanenkov, M. Ivanov, T. Kozlovskaya and V. Leshkov, arXiv:2206.08906v1 (17 June 2022), Question 10.1 and Proposition 4.1(2).",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The first permitted dimension is n = 3. The trivial group has only one tuple and thus only the identity map. In every other group the translation witness moves the all-identity tuple.",
+      "clause": "nontrivial",
+      "conclusion": "R cannot be any permutation of the coordinate positions.",
+      "definitions": "Question 10.1 immediately defines triviality as permutation of components. Equiv.Perm encodes exactly such permutations.",
+      "dependencies": "The Lean target imports Mathlib.Algebra.Group.Basic and Mathlib.Data.Fin.Basic. Section 3.1 gives the equation and Proposition 4.1(2) gives the commuting coordinate maps. The independently compiled solution uses only Target and its Mathlib imports.",
+      "hypotheses": "Every group G in an arbitrary universe and each natural dimension n > 2, including one-element groups.",
+      "nonvacuity": "For a ≠ 1, R(x₁,…,xₙ) = (a x₁,x₂,…,xₙ) is a solution, with inverse obtained by left multiplication by a⁻¹.",
+      "quantifiers": "The negated existential excludes every permutation σ with equality at all tuples and indices.",
+      "scope_and_credit": "V. Bardakov, B. Chuzinov, I. Emel’yanenkov, M. Ivanov, T. Kozlovskaya and V. Leshkov, arXiv:2206.08906v1 (17 June 2022), Question 10.1 and Proposition 4.1(2).",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The first permitted dimension is n = 3. The trivial group has only one tuple and thus only the identity map. In every other group the translation witness moves the all-identity tuple.",
+      "clause": "simplex-equation",
+      "conclusion": "The two opposite products of the lifted R agree, with nonincident edges fixed.",
+      "definitions": "In lexicographic edge order, removing the first vertex gives MI_(n−1) shifted by n, with initial row and column 1 through n, as in §3.1. At an edge (a,b), a<b, the slot is b−1 at a and a at b in zero-based numbering. The two folds go through all n+1 vertices in opposite orders.",
+      "dependencies": "The Lean target imports Mathlib.Algebra.Group.Basic and Mathlib.Data.Fin.Basic. Section 3.1 gives the equation and Proposition 4.1(2) gives the commuting coordinate maps. The independently compiled solution uses only Target and its Mathlib imports.",
+      "hypotheses": "Every group G in an arbitrary universe and each natural dimension n > 2, including one-element groups.",
+      "nonvacuity": "For a ≠ 1, R(x₁,…,xₙ) = (a x₁,x₂,…,xₙ) is a solution, with inverse obtained by left multiplication by a⁻¹.",
+      "quantifiers": "For every edge-labeling both compositions give the same entire labeling.",
+      "scope_and_credit": "V. Bardakov, B. Chuzinov, I. Emel’yanenkov, M. Ivanov, T. Kozlovskaya and V. Leshkov, arXiv:2206.08906v1 (17 June 2022), Question 10.1 and Proposition 4.1(2).",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The first permitted dimension is n = 3. The trivial group has only one tuple and thus only the identity map. In every other group the translation witness moves the all-identity tuple.",
+      "clause": "existence-criterion",
+      "conclusion": "The existence criterion answers the literal parenthesized elementary case of the question in each dimension, including the one-element group.",
+      "definitions": "The full existential with bijectivity, elementary condition, simplex equation and exclusion of permutations is equivalent to a nonidentity group element.",
+      "dependencies": "The Lean target imports Mathlib.Algebra.Group.Basic and Mathlib.Data.Fin.Basic. Section 3.1 gives the equation and Proposition 4.1(2) gives the commuting coordinate maps. The independently compiled solution uses only Target and its Mathlib imports.",
+      "hypotheses": "Every group G in an arbitrary universe and each natural dimension n > 2, including one-element groups.",
+      "nonvacuity": "For a ≠ 1, R(x₁,…,xₙ) = (a x₁,x₂,…,xₙ) is a solution, with inverse obtained by left multiplication by a⁻¹.",
+      "quantifiers": "Every group G in an arbitrary universe and each natural dimension n > 2, including one-element groups.",
+      "scope_and_credit": "V. Bardakov, B. Chuzinov, I. Emel’yanenkov, M. Ivanov, T. Kozlovskaya and V. Leshkov, arXiv:2206.08906v1 (17 June 2022), Question 10.1 and Proposition 4.1(2).",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "25e17033036048b7dff95573d5adc30d6f8dbdfb985071ea2797875e74467167",
+  "repository": "lean4human/L4H-20261209-025303-1449-BardakovBijectiveElementarySimplex",
+  "reviewer_operation": "site-review-BSqaVb2qe9RI53L2jv1QuRQhJZiHRmavSuaOlmB9iPI",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "I independently read the fixed arXiv v1 PDF, §§3.1, 4, 9.1, and 10.1. Proposition 4.1(2) proves that pairwise commuting coordinate self-maps give a simplex solution. Put one left translation by a ≠ 1 in a fixed slot and identities in all others. The inverse uses a⁻¹. Every coordinate permutation fixes the all-identity tuple, which this map moves. If every element is the identity, every tuple is identical and every map is the identity permutation. This gives both directions of the frozen criterion for all n > 2. The literal question is a set-theoretic existence question, and the parenthesized elementary case is explicit in the title, statement, hypotheses and Lean target. Universal verbal solutions receive separate discussion in §10; the statement after Theorem 10.7 has tension with the printed triviality definition, since even inversion in a single coordinate satisfies Proposition 4.1(2) and can be nontrivial on free nonabelian groups. The six original authors and the source result are credited. The exact target bytes and both bilingual publication contents were checked, and the full local solution was independently compiled against the frozen target under its pinned Lean and Mathlib environment.",
+  "source_digest": "81d88e6532dd346a831b1a033c5affa87a911eae93dd9939051c641983e25640",
+  "target_id": "proposition"
+}
